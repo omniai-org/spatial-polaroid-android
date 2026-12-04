@@ -4,6 +4,19 @@
 
 iOS 和 Android 演示均免费，仅供非商业学术研究，与 Apple 无关联。照片只在本机处理。源码许可证由发布者选定。SHARP 衍生权重适用 Apple Machine Learning Research Model License。 [模型许可全文](https://github.com/apple/ml-sharp/blob/main/LICENSE_MODEL)
 
+## 权重下载
+
+模型页提供许可、版本和完整文件列表。Hugging Face 需要先在模型页接受许可，再使用账户的读取权限。 [Hugging Face 模型页](https://huggingface.co/Omni-AI-org/spatial-polaroid-sharp-768) · [ModelScope 模型页](https://www.modelscope.cn/models/omniai.org/spatial-polaroid-sharp-768)
+
+| 文件 | 下载 |
+| --- | --- |
+| `sharp_768.onnx` | [Hugging Face](https://huggingface.co/Omni-AI-org/spatial-polaroid-sharp-768/resolve/main/sharp_768.onnx) · [ModelScope](https://www.modelscope.cn/models/omniai.org/spatial-polaroid-sharp-768/resolve/master/sharp_768.onnx) |
+| `sharp.weights` | [Hugging Face](https://huggingface.co/Omni-AI-org/spatial-polaroid-sharp-768/resolve/main/sharp.weights) · [ModelScope](https://www.modelscope.cn/models/omniai.org/spatial-polaroid-sharp-768/resolve/master/sharp.weights) |
+
+将 `sharp_768.onnx` 和 `sharp.weights` 保存在同一目录。
+
+权重为 SHARP 的衍生模型，仅供非商业研究。手动下载时请同时保留模型仓库中的 `LICENSE_MODEL`。
+
 ## 拍摄和观看
 
 取景页用「翻转」切换前后镜头。「相册」从系统照片选择器打开已有照片并显影，「相纸墙」直接打开本机已经生成的空间照片。
