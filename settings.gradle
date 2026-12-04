@@ -1,0 +1,10 @@
+pluginManagement { repositories { google(); mavenCentral(); gradlePluginPortal() } }
+dependencyResolutionManagement { repositories { google(); mavenCentral(); mavenLocal() } }
+rootProject.name = 'SpatialPolaroidAndroid'
+include ':app'
+def checkout = file('../spatial-polaroid-android-sdk')
+def fallback = new File(checkout, 'settings.gradle').isFile() ? '../spatial-polaroid-android-sdk' : '../SharpSpatialAndroidSDK'
+def sdk = file(providers.gradleProperty('spatialSdkPath').getOrElse(fallback))
+if (new File(sdk, 'settings.gradle').isFile()) includeBuild(sdk) {
+    dependencySubstitution { substitute module('research.spatial:sharp-spatial-sdk') using project(':sdk') }
+}
